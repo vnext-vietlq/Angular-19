@@ -1,0 +1,29 @@
+<div class="bg-white/10 backdrop-blur-lg rounded-3xl shadow-2xl p-8 border border-white/20 text-white">
+    <div class="flex items-center mb-6">
+        <button routerLink="../../list" class="mr-4 p-2 hover:bg-white/10 rounded-full transition-colors">
+            ← Quay lại
+        </button>
+        <h2 class="text-3xl font-bold">👤 Chi Tiết Người Dùng</h2>
+    </div>
+
+    <div class="bg-white/20 rounded-2xl p-8 border border-white/10">
+        <div class="flex flex-col items-center mb-8">
+            <div class="w-24 h-24 bg-white/30 rounded-full flex items-center justify-center text-5xl mb-4">
+                👤
+            </div>
+            <h3 class="text-2xl font-bold">User ID: {{ userId }}</h3>
+            <p class="text-white/60">Đây là trang demo cho route param</p>
+        </div>
+
+        <div class="grid grid-cols-1 md:grid-cols-2 gap-6 max-w-2xl mx-auto">
+            <div class="bg-black/20 p-4 rounded-xl">
+                <p class="text-xs uppercase font-bold text-white/40 mb-1">Trạng thái</p>
+                <p class="font-semibold">Đang hoạt động</p>
+            </div>
+            <div class="bg-black/20 p-4 rounded-xl">
+                <p class="text-xs uppercase font-bold text-white/40 mb-1">Ngày tham gia</p>
+                <p class="font-semibold">22/01/2026</p>
+            </div>
+        </div>
+    </div>
+</div>

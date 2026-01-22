@@ -1,0 +1,42 @@
+<div class="min-h-screen bg-gray-900 text-white p-8">
+    <div class="max-w-5xl mx-auto">
+        <div class="flex justify-between items-center mb-8">
+            <div>
+                <h1 class="text-4xl font-bold text-emerald-400">{{ pageTitle }}</h1>
+                <p class="text-gray-400">Trang này được bảo vệ bởi AuthGuard 🛡️</p>
+            </div>
+            <div class="bg-emerald-500/10 text-emerald-400 px-4 py-2 rounded-xl border border-emerald-500/20">
+                Admin Access Granted
+            </div>
+        </div>
+
+        <div class="grid grid-cols-1 md:grid-cols-3 gap-6 mb-8">
+            <div class="bg-gray-800 p-6 rounded-2xl border border-gray-700">
+                <p class="text-gray-400 text-sm mb-1">Quyền hạn (Static Data)</p>
+                <div class="flex flex-wrap gap-2 mt-2">
+                    @for (perm of permissions; track perm) {
+                    <span class="bg-gray-700 px-2 py-1 rounded text-xs font-mono">{{ perm }}</span>
+                    }
+                </div>
+            </div>
+            <div class="bg-gray-800 p-6 rounded-2xl border border-gray-700">
+                <p class="text-gray-400 text-sm mb-1">Trạng thái Guard</p>
+                <p class="text-2xl font-bold text-emerald-400">Active ✅</p>
+            </div>
+            <div class="bg-gray-800 p-6 rounded-2xl border border-gray-700">
+                <p class="text-gray-400 text-sm mb-1">Phiên làm việc</p>
+                <p class="text-2xl font-bold">24h 05m</p>
+            </div>
+        </div>
+
+        <div class="bg-emerald-500/5 border border-emerald-500/20 p-6 rounded-2xl">
+            <h4 class="font-bold text-emerald-400 mb-2">💡 Giải thích:</h4>
+            <ul class="text-gray-300 text-sm space-y-2 list-disc list-inside">
+                <li><strong>Guarded Route:</strong> Bạn chỉ có thể thấy trang này vì <code>AuthGuard</code> trả về
+                    <code>true</code>.</li>
+                <li><strong>Static Data:</strong> Tiêu đề "Admin Dashboard" và danh sách quyền hạn được truyền trực tiếp
+                    từ file <code>app.routes.ts</code>.</li>
+            </ul>
+        </div>
+    </div>
+</div>

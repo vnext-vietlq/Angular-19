@@ -1,0 +1,36 @@
+<div class="min-h-screen bg-gradient-to-br from-green-600 via-emerald-500 to-teal-500 p-4">
+    <div class="max-w-6xl mx-auto py-8">
+        <!-- Header Section -->
+        <div class="text-center mb-8">
+            <h1 class="text-5xl font-bold text-white mb-4">
+                👥 Quản Lý Người Dùng
+            </h1>
+            <p class="text-xl text-white/90">
+                Minh họa Nested Routing trong Angular 19
+            </p>
+        </div>
+
+        <!-- Sub Navigation Tabs -->
+        <div class="flex justify-center mb-8">
+            <div class="bg-white/10 backdrop-blur-md p-1 rounded-2xl border border-white/20 flex space-x-1">
+                <a routerLink="list" routerLinkActive="bg-white text-emerald-600 shadow-lg"
+                    class="px-6 py-2 rounded-xl text-white font-semibold transition-all duration-300 hover:bg-white/10">
+                    Danh Sách
+                </a>
+                <a routerLink="details/1" routerLinkActive="bg-white text-emerald-600 shadow-lg"
+                    class="px-6 py-2 rounded-xl text-white font-semibold transition-all duration-300 hover:bg-white/10">
+                    Chi Tiết (Demo)
+                </a>
+                <a routerLink="settings" routerLinkActive="bg-white text-emerald-600 shadow-lg"
+                    class="px-6 py-2 rounded-xl text-white font-semibold transition-all duration-300 hover:bg-white/10">
+                    Cài Đặt
+                </a>
+            </div>
+        </div>
+
+        <!-- Child Route Content -->
+        <div class="animate-fade-in">
+            <router-outlet></router-outlet>
+        </div>
+    </div>
+</div>
